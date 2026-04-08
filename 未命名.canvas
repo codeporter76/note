@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"f3ada0d56bf4dcf8","x":-144,"y":-9,"width":250,"height":60,"type":"text","text":"1. 开始新一轮游戏"},
+		{"id":"4d892f3cf4cd537f","x":-144,"y":100,"width":250,"height":60,"type":"text","text":"2. 弹出鼹鼠"},
+		{"id":"ce8b730ee98f2417","x":240,"y":-9,"width":165,"height":60,"color":"3","type":"text","text":"游戏计时器Timer"},
+		{"id":"8842eec4bff8eebe","x":198,"y":100,"width":250,"height":60,"type":"text","text":"3.鼹鼠弹出总信号返回"},
+		{"id":"289ff0c366c40eb9","x":-144,"y":203,"width":250,"height":60,"type":"text","text":"4. 击打"},
+		{"id":"d5a5c7aae2c259f1","x":-144,"y":303,"width":250,"height":60,"type":"text","text":"5. 鼹鼠触发消失逻辑\n"},
+		{"id":"30386c342f412ae0","x":-144,"y":383,"width":250,"height":60,"type":"text","text":"6.  鼹鼠消失总信号返回"},
+		{"id":"7dbac9518f79a640","x":198,"y":178,"width":250,"height":55,"color":"3","type":"text","text":"鼹鼠出现Timer记时"}
+	],
+	"edges":[
+		{"id":"8aaec1268ae67839","fromNode":"f3ada0d56bf4dcf8","fromSide":"bottom","toNode":"4d892f3cf4cd537f","toSide":"top"},
+		{"id":"ca77a0b4c4b43b22","fromNode":"7dbac9518f79a640","fromSide":"right","toNode":"d5a5c7aae2c259f1","toSide":"right","label":"超时"},
+		{"id":"1d5d035720a39610","fromNode":"289ff0c366c40eb9","fromSide":"bottom","toNode":"d5a5c7aae2c259f1","toSide":"top"},
+		{"id":"c18955083777f06c","fromNode":"30386c342f412ae0","fromSide":"left","toNode":"f3ada0d56bf4dcf8","toSide":"left"},
+		{"id":"6b1b5258366bec29","fromNode":"ce8b730ee98f2417","fromSide":"bottom","toNode":"8842eec4bff8eebe","toSide":"top"},
+		{"id":"28ea47368a27f6ba","fromNode":"ce8b730ee98f2417","fromSide":"left","toNode":"f3ada0d56bf4dcf8","toSide":"right"},
+		{"id":"fe5aec1683bb4542","fromNode":"ce8b730ee98f2417","fromSide":"left","toNode":"289ff0c366c40eb9","toSide":"right"},
+		{"id":"fc381a5ed26d7e41","fromNode":"8842eec4bff8eebe","fromSide":"bottom","toNode":"7dbac9518f79a640","toSide":"top"}
+	]
+}
